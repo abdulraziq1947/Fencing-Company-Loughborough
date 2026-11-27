@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fencingcompanyloughborough.co.uk/sitemap.xml
